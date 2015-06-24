@@ -1,3 +1,3 @@
 
-홈페이지는 <http://freecadweb.or.kr>
+홈페이지는 <http://freecadweb.org>
 
