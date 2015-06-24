@@ -2,6 +2,7 @@
 ### 가장 간단한 Git
 
 1. github 가입하고 repository 만들기
+
 처음 만드는 repository는 "계정.github.io" 이름으로 만들 것. (홈페이지 역할을 위해서)
 
 2. git용 폴더만들기 (로컬 리눅스 시스템의 계정이 "dong"일 경우)
