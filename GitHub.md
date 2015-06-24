@@ -5,20 +5,22 @@
 처음 만드는 repository는 "계정.github.io" 이름으로 만들 것. (홈페이지 역할을 위해서)
 
 2. git용 폴더만들기 (로컬 리눅스 시스템의 계정이 "dong"일 경우)
-`mkdir /home/dong/GIT`
-`cd /home/dong/GIT`
+<pre>
+mkdir /home/dong/GIT
+cd /home/dong/GIT
+</pre>
 
 3. 로컬 git 저장소로 환경구성
-`git init`
+<pre>git init</pre>
 
 4. github에 만들어둔 repository 받아오기
-`git clone https://github.com/계정/계정.github.io.git`
-`cd ./계정.github.io.git`
+<pre>git clone https://github.com/계정/계정.github.io.git
+cd ./계정.github.io.git</pre>
 
 5. 수정작업후 올리기
-`git add *`
-`git commit -m '간단한 설명'`
-`git push origin master`
+<pre>git add *
+git commit -m '간단한 설명'
+git push origin master</pre>
 
 
 ### GitHub 마크다운 한글 설명서
