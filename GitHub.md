@@ -1,6 +1,3 @@
-### Jekyll,Git 을 몰라도 무료 Github Pages 즐기기 (링크)
-<http://ilmol.com/2015/01/Jekyll,Git%20%EC%9D%84%20%EB%AA%B0%EB%9D%BC%EB%8F%84%20%EB%AC%B4%EB%A3%8C%20Github%20Pages%20%EC%A6%90%EA%B8%B0%EA%B8%B0.html>
-
 
 
 ### 일단 닥치고 따라해 보는 Git
@@ -42,12 +39,14 @@ git push origin master
 
 
 
+### Jekyll,Git 을 몰라도 무료 Github Pages 즐기기 (Jekyll을 사용하는 블로그 제작하는 방법)
+<http://ilmol.com/2015/01/Jekyll,Git%20%EC%9D%84%20%EB%AA%B0%EB%9D%BC%EB%8F%84%20%EB%AC%B4%EB%A3%8C%20Github%20Pages%20%EC%A6%90%EA%B8%B0%EA%B8%B0.html>
+
 
 ### GitHub 마크다운 한글 설명서
 
 <https://github.com/demun/demunCode/blob/master/Markdown/readme.md>
 <https://nolboo.github.io/blog/2014/03/25/github-flavored-markdown/>
-
 
 
 
