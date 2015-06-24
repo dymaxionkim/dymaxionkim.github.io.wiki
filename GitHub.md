@@ -26,4 +26,5 @@ git push origin master</pre>
 ### GitHub 마크다운 한글 설명서
 
 <https://github.com/demun/demunCode/blob/master/Markdown/readme.md>
+<https://nolboo.github.io/blog/2014/03/25/github-flavored-markdown/>
 
