@@ -43,4 +43,8 @@ git push origin master
 <https://nolboo.github.io/blog/2014/03/25/github-flavored-markdown/>
 
 
+### YouTube 연결하는 마크다운 형태
+```
+[![설명](그림URL)](동영상URL)
+```
 [![Transient Linear Elastic with Elmer 3](https://i.ytimg.com/vi_webp/HGqn0NhYFFc/mqdefault.webp)](https://youtu.be/HGqn0NhYFFc)
