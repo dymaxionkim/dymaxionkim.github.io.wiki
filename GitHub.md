@@ -4,6 +4,8 @@
 
 _Git, GitHub 체계를 전혀 모르겠으면 일단 닥치고 아래 순서대로 따라해 보면 됩니다._
 
+_오리지널 설명서 : <https://pages.github.com/>_
+
 ##### github 가입하고 repository 만들기
 > 처음 만드는 repository는 "계정.github.io" 이름으로 만들 것. (메인 홈페이지 역할을 하도록 만들어주기 위해서)
 
