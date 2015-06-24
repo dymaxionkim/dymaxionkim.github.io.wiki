@@ -3,15 +3,10 @@ This Wiki is in Korean language.
 
 ***
 
-## Dymaxion.Kim
-### [[Portfolio|포트폴리오]]
-### [[Resume|인적사항]]
+### about [[DymaxionKim|DymaxionKim]]
 
-## Engineering with FOSS
-### FreeCAD
-#### Gmsh
-####Paraview
-### Salome
-### ElemrFEM
+### Engineering with FOSS
+#### FOSS
+#### Cases
 
 
