@@ -7,11 +7,7 @@ This Wiki is in Korean language.
 
 ### Engineering with FOSS
 #### FOSS
-[[FreeCAD|FreeCAD]]
-[[Gmsh|Gmsh]]
-[[Elmer|Elmer]]
-[[Paraview|Paraview]]
-[[Julia|Julia]]
+[[FreeCAD|FreeCAD]], [[Gmsh|Gmsh]], [[Elmer|Elmer]], [[Paraview|Paraview]], [[Julia|Julia]]
 
 #### Cases
 
