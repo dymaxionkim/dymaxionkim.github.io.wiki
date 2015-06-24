@@ -1,0 +1,25 @@
+
+### 가장 간단한 Git
+
+1. github 가입하고 repository 만들기
+처음 만드는 repository는 "계정.github.io" 이름으로 만들 것. (홈페이지 역할을 위해서)
+
+2. git용 폴더만들기 (로컬 리눅스 시스템의 계정이 "dong"일 경우)
+`mkdir /home/dong/GIT`
+`cd /home/dong/GIT`
+
+3. 로컬 git 저장소로 환경구성
+`git init`
+
+4. github에 만들어둔 repository 받아오기
+`git clone https://github.com/계정/계정.github.io.git`
+`cd ./계정.github.io.git`
+
+5. 수정작업후 올리기
+`git add *`
+`git commit -m '간단한 설명'`
+`git push origin master`
+
+
+
+
