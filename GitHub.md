@@ -29,6 +29,5 @@ git push origin master</pre>
 
 <https://github.com/demun/demunCode/blob/master/Markdown/readme.md>
 <https://nolboo.github.io/blog/2014/03/25/github-flavored-markdown/>
-<https://github.com/haroopress/haroopress-data/blob/master/articles/haroopress-v0-dot-9/index.markdown>
 
 
