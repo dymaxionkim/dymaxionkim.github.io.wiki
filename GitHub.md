@@ -29,6 +29,7 @@ git init
 ##### github에 만들어둔 repository 받아오기
 ```bash
 git clone https://github.com/계정/계정.github.io.git
+git clone https://github.com/계정/계정.github.io.wiki.git
 cd ./계정.github.io
 ```
 
