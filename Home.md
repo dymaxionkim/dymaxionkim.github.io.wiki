@@ -13,6 +13,7 @@ This Wiki is in Korean language.
 ***
 
 ### Cases
+[[시스템 셋팅|System Setting]]
 
 ***
 
