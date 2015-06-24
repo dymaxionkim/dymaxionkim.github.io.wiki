@@ -33,11 +33,17 @@ git clone https://github.com/계정/계정.github.io.wiki.git
 cd ./계정.github.io
 ```
 
-##### 수정작업후 올리기
+##### 로컬 쪽에서 수정작업후 GitHub에 올리기
 ```bash
 git add *
 git commit -m '간단한 설명'
 git push origin master
+```
+
+
+##### GitHub 쪽에서 수정작업후 로컬 쪽으로 업데이트 해 주기
+```bash
+git pull
 ```
 
 
