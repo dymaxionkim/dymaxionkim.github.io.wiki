@@ -1,3 +1,5 @@
+### Jekyll,Git 을 몰라도 무료 Github Pages 즐기기 (링크)
+<http://ilmol.com/2015/01/Jekyll,Git%20%EC%9D%84%20%EB%AA%B0%EB%9D%BC%EB%8F%84%20%EB%AC%B4%EB%A3%8C%20Github%20Pages%20%EC%A6%90%EA%B8%B0%EA%B8%B0.html>
 
 ### 일단 닥치고 따라해 보는 Git
 
