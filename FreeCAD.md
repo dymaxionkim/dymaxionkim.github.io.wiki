@@ -10,7 +10,7 @@
 ### 장점
 * GPL 라이센스다.
 * 나름 상당히 다양한 플러그인, 스크립트 등 확장 가능한 툴들이 개발되어 있고 성숙해가는 중이다.
-* Python Script를 배워서 쓰게 되면 자신만의 CAD 환경을 구축해 갈 수 있고, 또 득정 용도에 특화된 모델러를 얻을 수 있다.
+* Python Script를 배워서 쓰게 되면 자신만의 CAD 환경을 구축해 갈 수 있고, 또 특정 용도에 특화된 모델러를 얻을 수 있다.
 * 기본적인 Parametric Modeling 기법을 적용하는 것이 가능하다.
 
 ### 단점
@@ -34,5 +34,4 @@ sudo apt-get update
 sudo apt-get install freecad ccx netgen
 ```
 
-### 부품 하나 그려보기
 
