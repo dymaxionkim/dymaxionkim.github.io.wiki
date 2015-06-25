@@ -13,6 +13,7 @@
 ### 단축키
 * Auto-Completion : `Tab`
 * Evaluation : `Ctrl+Enter`
+* Save File : `Ctrl+s`
 * Commands : `Ctrl+Space`
 
 
