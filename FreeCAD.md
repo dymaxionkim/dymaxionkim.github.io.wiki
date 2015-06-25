@@ -22,7 +22,7 @@
 
 ### 배경지식
 * Solid & Non-Manifold 3D CAD 커널 중에서 오픈소스화 된 유일한 것이 바로 Open-Cascade이다.
-* 하지만 Open-Cascade는 아무래도 ACIS, Parasolid, Grinite 등의 상용 CAD커널 보다는 신뢰성 및 완성도가 떨어지는 편이라고 한다.
+* 하지만 Open-Cascade는 아무래도 ACIS, Parasolid, Granite 등의 상용 CAD커널 보다는 신뢰성 및 완성도가 떨어지는 편이라고 한다.
 * 그래도 상당히 쓸만은 하므로 오픈소스 쪽에서는 대부분 이걸 사용한다.
 * FreeCAD의 장점을 극대화 하려면, Python Script를 적극 활용해서 일종의 Computational Modeling 도구처럼 사용하는 쪽이 적절하지 않나 싶다.
 
