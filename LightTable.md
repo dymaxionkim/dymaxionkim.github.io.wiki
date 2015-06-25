@@ -26,7 +26,7 @@
 * 터미널에서 `sudo LightTable`해서 루트 권한으로 실행할 것.
 * Commands에서 `Plugins: Show plugin Manager` 해서 `markdown` 검색한 다음에 Install하면 됨.
 * LightTable을 종료하고, 다시 사용자권한으로 `LightTable` 실행.
-* 아무 .md 파일 하나 만들어서 내용을 써 넣어 본 후, Commands에서 `Markdown: watch this editor for changes` 해 주면 랜더링된 화면이 나온다.
+* 아무 .md 파일 하나 만들어서 내용을 써 넣어 본 후, Commands에서 `Markdown: watch this editor for changes` 해 주면 랜더링된 화면이 나온다.  끝!
 
 ### 기타 자세한 설명서
 * [표준설명서](http://docs.lighttable.com/)
