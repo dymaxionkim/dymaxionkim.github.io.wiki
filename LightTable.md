@@ -19,11 +19,11 @@
 
 
 ### 줄번호 표시하게 설정
-Commands에서 `Settings: User behaviors` 해서 `[:editor :lt.objs.editor/line-numbers]` 삽입하면 됨.
+* Commands에서 `Settings: User behaviors` 해서 `[:editor :lt.objs.editor/line-numbers]` 삽입하면 됨.
 
 
 ### 마크다운 편집하는 플러그인 설치 방법
 
 
 ### 기타 자세한 설명서 원본
-<http://docs.lighttable.com/>
+* <http://docs.lighttable.com/>
