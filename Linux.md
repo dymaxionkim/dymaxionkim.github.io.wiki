@@ -16,7 +16,7 @@
 
 ### 준비물
 * 윈도우PC (RAM 8GB 이상 추천)
-* [VirtualBox](https://www.virtualbox.org/)
+* [VirtualBox](https://www.virtualbox.org/) : 설치본을 다운로드 받은후 윈도우PC에 설치한다.
 * [Chromixium](http://chromixium.org/) : 64bit 버전을 다운로드 받는다.
 
 
