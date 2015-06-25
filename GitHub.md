@@ -35,9 +35,9 @@ cd ./계정.github.io
 
 ##### 로컬 쪽에서 수정작업후 GitHub에 올리기
 ```bash
-git add *
+git add --all
 git commit -m '간단한 설명'
-git push origin master
+git push -u origin master
 ```
 
 
