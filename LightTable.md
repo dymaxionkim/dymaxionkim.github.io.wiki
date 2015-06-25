@@ -5,9 +5,9 @@
 
 
 ### 단축키
-Auto-Completion : `Tab`
-Evaluation : `Ctrl+Enter`
-Commands : `Ctrl+Space`
+* Auto-Completion : `Tab`
+* Evaluation : `Ctrl+Enter`
+* Commands : `Ctrl+Space`
 
 
 ### 줄번호 표시하게 설정
