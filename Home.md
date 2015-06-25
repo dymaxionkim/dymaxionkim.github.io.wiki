@@ -3,17 +3,20 @@
 
 ***
 
-### about [[DymaxionKim|DymaxionKim]]
+### [[DymaxionKim?|DymaxionKim]]
 
 ***
 
-### FOSS
-[[Linux|Linux]], [[GitHub|GitHub]], [[FreeCAD|FreeCAD]], [[Gmsh|Gmsh]], [[Elmer|Elmer]], [[Paraview|Paraview]], [[Julia|Julia]], [[LightTable|LightTable]]
+### 소프트웨어들
+* [[Linux|Linux]], [[GitHub|GitHub]], [[FreeCAD|FreeCAD]], [[Gmsh|Gmsh]], [[Elmer|Elmer]], [[Paraview|Paraview]], [[Julia|Julia]], [[LightTable|LightTable]]
 
 ***
 
-### Cases
-[[시스템 셋팅|System Setting]]
+### 케이스별 문제 해결
+* 간단한 구조 해석 해 보기
+* 간단한 열전달 해석 해 보기
+* 간단한 유체해석 해 보기
+
 
 ***
 
