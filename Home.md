@@ -1,9 +1,6 @@
 
-<img height=70 src="https://cloud.githubusercontent.com/assets/12775748/8325426/8d92a414-1a94-11e5-840d-a835bc9a6787.png">  Welcome to the [dymaxionkim.github.io](http://dymaxionkim.github.io/) wiki!
-
-***
-
-### [[DymaxionKim?|DymaxionKim]]
+<img height=70 src="https://cloud.githubusercontent.com/assets/12775748/8325426/8d92a414-1a94-11e5-840d-a835bc9a6787.png">
+### [[DymaxionKim|DymaxionKim]]의 기계공학 실습
 
 ***
 
