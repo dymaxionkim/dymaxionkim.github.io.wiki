@@ -23,7 +23,9 @@
 
 
 ### 마크다운 편집하는 플러그인 설치 방법
+* 터미널에서 `sudo LightTable`해서 루트 권한으로 실행할 것.
 * Commands에서 `Plugins: Show plugin Manager` 해서 `markdown` 검색한 다음에 Install하면 됨.
+* 
 
 ### 기타 자세한 설명서
 * [표준설명서](http://docs.lighttable.com/)
