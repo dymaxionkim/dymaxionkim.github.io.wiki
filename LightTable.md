@@ -1,8 +1,14 @@
 ### LightTable ?
-텍스트 편집기다.  Clojure라는 언어를 주로 사용해서 만들었다고 한다.  코딩하는 사람들이 애용하는 편집기로는 Vim, Emacs 같은 오래된 것들부터 Sublime Text, Atom 등등해서 여러가지 많은데 각자 장단점이 있다.  그중에서도 LightTable은 최신기술로 개발된 오픈소스 에디터이므로 앞으로 전망이 좋은 듯 하다.  기본적인 사상은, (1)단순+간단  (2)크로스플랫폼  (3)단축키권장 등인 듯 하다.
+* 텍스트 편집기다.  Clojure라는 언어를 주로 사용해서 만들었다고 한다.
+* 코딩하는 사람들이 애용하는 편집기로는 Vim, Emacs 같은 오래된 것들부터 Sublime Text, Atom 등등해서 여러가지 많은데 각자 장단점이 있다.
+* 그중에서도 LightTable은 최신기술로 개발된 오픈소스 에디터이므로 앞으로 전망이 좋은 듯 하다.
+* 기본적인 사상은, (1)단순+간단  (2)크로스플랫폼  (3)단축키권장 등인 듯 하다.
 
 ### 설치 방법
-
+* 다운로드 : <http://lighttable.com/>
+* 압축풀기 : 아무데나 풀어도 되지만 가급적 root 권한으로 `/opt/LightTable`으로 넣는 것이 좋겠다.
+* 실행파일 심볼릭 링크 : 터미널에서 `sudo ln -s /opt/LightTable/LightTable /usr/bin/LightTable` 명령을 준다.
+* 그럼 아무 데서나 `LightTable` 명령을 주면 그 자리에서 실행된다.
 
 ### 단축키
 * Auto-Completion : `Tab`
