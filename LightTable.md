@@ -33,4 +33,3 @@
 * [일본사람이 쓴 간단한 설정 방법 설명서](http://translate.google.com/translate?hl=ko&sl=auto&tl=ko&u=http%3A%2F%2Fqiita.com%2Ftenten0213%2Fitems%2F4089179cbc88bbdd950c)
 
 
-test
