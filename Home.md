@@ -5,12 +5,15 @@
 ***
 
 ### 일러두기
-* 대상자
-* 목표
-* 제약조건
+* [[대상자|Target]]
+* [[목표|Aim]]
+* [[제약조건|Condition]]
 
-### 필요한 소프트웨어들
+### 소프트웨어들 설치
 * [[Linux|Linux]], [[GitHub|GitHub]], [[FreeCAD|FreeCAD]], [[Gmsh|Gmsh]], [[Elmer|Elmer]], [[Paraview|Paraview]], [[Julia|Julia]], [[LightTable|LightTable]]
+
+### 각 소프트웨어 사용방법 맛보기
+* [[Linux|Using_Linux]], [[GitHub|Using_GitHub]], [[FreeCAD|Using_FreeCAD]], [[Gmsh|Using_Gmsh]], [[Elmer|Using_Elmer]], [[Paraview|Using_Paraview]], [[Julia|Using_Julia]], [[LightTable|Using_LightTable]]
 
 ### 첫걸음 맛보기
 * 간단한 구조해석 (FreeCAD, Elmer)
