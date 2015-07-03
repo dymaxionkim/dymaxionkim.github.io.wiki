@@ -9,7 +9,7 @@
 * [[목표|Aim]]
 * [[제약조건|Condition]]
 
-### 소프트웨어들 설치
+### 핵심 소프트웨어들 설치
 * [[Linux|Linux]], [[GitHub|GitHub]], [[FreeCAD|FreeCAD]], [[Gmsh|Gmsh]], [[Elmer|Elmer]], [[Paraview|Paraview]], [[Julia|Julia]], [[LightTable|LightTable]]
 
 ### 각 소프트웨어 사용방법 맛보기
