@@ -1,4 +1,4 @@
-[[DymaxionKim|DymaxionKim]]의 기계공학 실습
+### [[DymaxionKim|DymaxionKim]]의 기계공학 실습
 ***
 ### 일러두기
 * [[대상자|Target]]
