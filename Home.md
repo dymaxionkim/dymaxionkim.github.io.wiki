@@ -1,6 +1,6 @@
 
 <img height=70 src="https://cloud.githubusercontent.com/assets/12775748/8325426/8d92a414-1a94-11e5-840d-a835bc9a6787.png">
-### [[DymaxionKim|DymaxionKim]]의 기계공학 실습
+### [[DymaxionKim|DymaxionKim]]'s Computational Mechanical Engineering
 
 ***
 
@@ -10,10 +10,10 @@
 * [[제약조건|Condition]]
 
 ### 핵심 소프트웨어들 설치
-* [[Linux|Linux]], [[GitHub|GitHub]], [[FreeCAD|FreeCAD]], [[Gmsh|Gmsh]], [[Elmer|Elmer]], [[Paraview|Paraview]], [[Julia|Julia]], [[LightTable|LightTable]]
+* [[Linux|Linux]], [[GitHub|GitHub]], [[FreeCAD|FreeCAD]], [[Gmsh|Gmsh]], [[Elmer|Elmer]], [[Paraview|Paraview]], [[LightTable|LightTable]], [[Julia|Julia]], [[SientificPython|SientificPython]]
 
 ### 각 소프트웨어 사용방법 맛보기
-* [[Linux|Using_Linux]], [[GitHub|Using_GitHub]], [[FreeCAD|Using_FreeCAD]], [[Gmsh|Using_Gmsh]], [[Elmer|Using_Elmer]], [[Paraview|Using_Paraview]], [[Julia|Using_Julia]], [[LightTable|Using_LightTable]]
+* [[Linux|Using_Linux]], [[GitHub|Using_GitHub]], [[FreeCAD|Using_FreeCAD]], [[Gmsh|Using_Gmsh]], [[Elmer|Using_Elmer]], [[Paraview|Using_Paraview]], [[LightTable|Using_LightTable]], [[Julia|Using_Julia]], [[SientificPython|Using_SientificPython]]
 
 ### 첫걸음 맛보기
 * 간단한 구조해석 (FreeCAD, Elmer)
