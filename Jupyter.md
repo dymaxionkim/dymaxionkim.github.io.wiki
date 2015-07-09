@@ -5,7 +5,7 @@
 > 그런데 여러 언어들의 커널을 Jupiter에 설치하는 방법은 아직 일관되게 구성되어 있지 않아서, 각각 시도해 볼 수 밖에 없다.
 
 
-### Python 환결 설정
+### Python 환경 설정
 * `sudo apt-get install python-pip` : pip 패키지 관리자 설치
 * `sudo pip install pip-tools matplotlib jinja2 sphinx pyzmq pygments tornado nose readline` : 필요한 패키지 설치
 
@@ -70,10 +70,10 @@ quit()
 ### Octave 커널 추가
 * `sudo apt-get install octave octave-control octave-plot octave-symbolic` : Octave 본체 설치 (다른 패키지는 필요할 때 나중에 추가 설치 가능)
 * `sudo pip install octave_kernel` : Jupyter와 연결해 주는 Octave-kernel 패키지 설치
-* 이 커널은 iPython3 를 필요로 하므로 에러 발생 : 해결책은 나중에 찾자.
+* 이 커널은 iPython3으로 실행되어야 하는데, 에러 발생 : 해결책은 나중에 찾자. (보류)
 
 
-### Javascripot 커널 추가
+### Javascript 커널 추가
 * `sudo apt-get install nodejs-legacy npm ipython ipython-notebook libzmq-dev` : Node.js 등을 추가 설치
 * `sudo npm install -g ijavascript` : Javascript 패키지 관리자인 npm으로 iJavascript 설치
 * `ijs` : 최초 실행 (두 번째부터는 `ipython notebook` 명령으로 해도 됨)
