@@ -1,4 +1,8 @@
 
+![Mechanical_Julia](https://cloud.githubusercontent.com/assets/12775748/8591195/91806650-2661-11e5-853f-c24521c7e704.png)
+# Mechanical Julia
+
+
 ## 배경지식
 *
 
