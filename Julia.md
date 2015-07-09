@@ -1,6 +1,7 @@
 
 ### 소개
 * <http://julialang.org/>
+* 한국내 사용자 커뮤니티 <https://www.facebook.com/groups/juliakorea/>
 * 수치해석, 과학기술자를 위한 동적 스크립트 언어이다.
 * 2012년부터 MIT에서 스테판 카르핀스키(Stefan Karpinski)를 포함한 몇 명의 팀이 만들었다.
 * 유니코드 기반, LLVM 백엔드 컴파일러, JIT 등의 최신기술을 최대한 이용해서 개발되었다.  현존하는 과학기술용 언어 중에서 가장 최신의 물건이다.
@@ -36,8 +37,13 @@
 ### 설치 방법
 * 우선 Python 환경부터 만들어준다.  Julia의 기초적인 패키지에서 이것들을 갖다 쓰게 된다.  터미널에서 아래 명령을 준다.
 ```bash
-sudo apt-get install ipython-notebook python-matplotlib
+sudo apt-get install python-pip
+sudo pip install ipython[notebook]
+sudo pip install jsonschema
+sudo pip install pip-tools matplotlib jinja2 sphinx pyzmq pygments tornado nose readline
+sudo pip-review --interactive
 ```
+* `pip`는 python의 패키지 관리자이다.  위에서 마지막 명령을 주면 메시지에 따라서 모든 패키지를 다 업그레이드 해 주면 된다.
 * 그리고 Julia 저장소를 설정하고 설치한다.
 ```bash
 sudo add-apt-repository ppa:staticfloat/juliareleases
@@ -46,7 +52,7 @@ sudo apt-get update
 sudo apt-get install julia
 sudo apt-get upgrade
 ```
-* 이제 Julia를 터미널에서 `julia`라고 쳐서 실행해 본다.  실행이 잘 되면 Julia 프롬프트상에서 다음의 명령을 쳐서 기초적인 패키지를 먼저 깔아준다.
+* 이제 Julia를 터미널에서 `julia`라고 쳐서 실행해 본다.  실행이 잘 되면 Julia 프롬프트상에서 다음의 명령을 쳐서 기초적인 패키지를 먼저 깔아준다.  참고로, `Pkg`는 Julia의 패키지 관리자이다.
 ```matlab
 Pkg.init()
 Pkg.add("Jewel")
@@ -56,6 +62,7 @@ Pkg.add("IJulia")
 Pkg.update()
 ```
 * 이정도만 해도 기본적인 Plot정도 하는데는 충분하다.  추가적인 라이브러리들은 [이곳](http://pkg.julialang.org/)에서 보고 골라 쓰면 된다.
+* 위에서 설치된 패키지들 중에서, [ipython-notebook](http://ipython.org/)은 최신버전으로 업그레이드 되었기 때문에 나중에 실행시키면 [jupyter](https://jupyter.org/) 환경이 실행될 것이다.
 
 ### Juno IDE 설치 방법
 * 이제 Julia 코딩을 위한 에디터가 필요하다.  아무거나 써도 되지만 제일 좋은 것은 환경이 잘 갖춰진 전용 에디터를 쓰는 것이다.  Julia 홈페이지에서 Juno IDE를 다운로드 받아서 `/opt/Juno`로 풀어넣고 써도 되는데, 보니까 사소한 버그가 있어서 찜찜하다.  그냥 Juno의 원본인 LightTable 에디터를 깔아서 쓰는게 더 깔끔한 것 같다. LightTable 설치는 [[이곳|LightTable]]을 참고한다.
@@ -64,7 +71,7 @@ Pkg.update()
 * Commands에서 `Plugins: Show plugin Manager` 해서 `julia`를 검색한 다음에 Julia 및 Juno의 2개 패키지를 Install하면 된다.
 * LightTable을 종료하고, 다시 사용자권한으로 `LightTable` 실행.
 * 그럼 자동적으로 Juno가 LightTable 내부에서 실행되면서 Julia와 연결된다.
-* 아무 .jl 파일 하나 만들어서 내용을 써 넣어 본 후, `Ctrl+Enter`로 실행해 보면 된다. 끝!
+* 아무 .jl 파일 하나 만들어서 내용을 써 넣어 본 후, `Shift+Enter`로 실행해 보면 된다. 끝!
 
 ### IJulia를 사용해 보기
 * Juno 에디터 말고 다른 방법도 있다.  아까 설치된 패키지인 IJulia를 이용하는 것이다.
@@ -74,8 +81,14 @@ Pkg.update()
 using IJulia
 notebook()
 ```
-* 그러면 내부적으로 iPython notebook 기능이 실행되면서, 그 위에 Julia 편집 패키지가 올라타게 된다.  시스템에서 로컬 웹서버가 만들어지고, 그것에 연결되도록 시스템의 기본 웹브라우저가 실행되면서 iJulia 편집 환경이 나타나게 된다.
-* 이렇게 작업해도 좋긴 한데 아무래도 다양한 기능 같은게 아직 덜 붙어있어서 불편하다.  그냥 이런게 된다 정도만 확인하면 될 것 같다.
+* 또는 터미널에서 이렇게 명령을 줘도 바로 실행된다.  (단, 이 경우에는 실행 후에 커널을 Julia로 선택해 줘야 Julia 명령이 먹는다.)
+```bash
+ipython notebook
+```
+* 그러면 내부적으로 iPython notebook(=Jupiter) 기능이 실행되면서, 그 위에 Julia 편집 패키지가 올라타게 된다.  시스템에서 로컬 웹서버가 만들어지고, 그것에 연결되도록 시스템의 기본 웹브라우저가 실행되면서 iJulia 편집 환경이 나타나게 된다.
+* 참고로, Jupyter라는 것은 기존의 iPython Notebook의 업그레이드 버전이라고 보면 된다.  기존에는 Python 전용이었는데 이제부터는 다른 다양한 언어들도 이곳에서 전부 실행 가능하게 되었다.  실행 가능한 언어들의 목록은 [이곳](https://github.com/ipython/ipython/wiki/IPython-kernels-for-other-languages)을 참고.  Jupyter로 여러가지 언어들의 커널을 설치해 보려면 [[이곳 | Jupyter]] 참조.
+* Jupyter의 웹환경을 사용하는 IJulia를 사용할 경우, 작성된 코드 및 문서는 *.ipynb 포멧으로 저장된다.  텍스트 편집기로 열어보면 xml 파일임을 알 수 있는데, 이것 y체만으로는 써먹을데가 없겠지만... [Github의 Gist](https://gist.github.com/) 및 [nbviewer](http://nbviewer.ipython.org/) 서비스를 이용하면 아주 편리하게 웹에 자신의 Notebook 내용을 그대로 얼려서 게시할 수 있다는 잇점이 있다.
+* 참고로 Gist라는 것은 소스코드를 복사해 넣고 웹에서 예쁘고 편리하게 사용할 수 있도록 주소를 제공해 주는 서비스이다.  Gist에 간단한 문장이나 코드를 복사해 넣고 URL주소를 받은 다음, 그 주소를 html 작성할 때 그 주소를 이용해서 삽입(embed)해 넣으면 예쁘게 하이라이트된 코드를 보여줄 수 있다.  *.ipynb 파일은 xml 코드 전체를 통째로 복사해 넣으면 된다.  Nbviewer 서비스는, 여기에 Gist 주소를 넣고 변환을 시킨 후 나오는 URL주소를 삽입(embed)해 넣으면 *.ipynb 파일이 원래의 모습 그대로 얼려져서 웹에 게시할 수 있게 된다.  좀 더 구체적인 사용방법은 [이곳](https://code.google.com/p/bio-k/wiki/BioInformaticsUsingPythonIPython )을 참고.
 
 ### [JuliaBox.org](https://juliabox.org/) 서비스
 * IJulia 환경을 이용해서 퍼블릭 서비스도 하고 있다.  그냥 들어가서 계정만들거나 SNS계정으로 접속해서 사용하면 된다.  온라인으로 작업 가능하므로 편리하긴 한데, 한달정도 써 보니까 인터넷 접속이 불안정할 경우에 가끔 데이타가 날아가버리거나 할 수도 있어서 저장 등에 극히 유의해야겠다 싶었다.
