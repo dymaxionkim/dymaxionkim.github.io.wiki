@@ -79,6 +79,24 @@ quit()
 * `ijs` : 최초 실행 (두 번째부터는 `ipython notebook` 명령으로 해도 됨)
 
 
+### Jupyter 실행 명령 설정
+* `ipython notebook` : Jupyter 실행 명령.
+* 명령을 더 간소하게 하기 위해 다음 조치를 취할 수 있다.
+```
+sudo l3afpad /opt/Jupyter.sh
+```
+편집기에 다음 내용을 복사해 넣고 저장 후 종료.
+```bash
+#!/bin/bash
+cd /home/dong
+ipython notebook
+```
+```
+sudo chmod 700 /opt/Jupyter.sh
+sudo ln -s /opt/Jupyter.sh /usr/bin/Jupyter
+```
+
+
 
 ### Refs.
 * http://blog.nacyot.com/articles/2015-05-08-jupyter-multiple-pythons/
