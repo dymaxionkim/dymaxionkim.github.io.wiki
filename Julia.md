@@ -87,7 +87,7 @@ notebook()
 ipython notebook
 ```
 * 그러면 내부적으로 iPython notebook(=Jupiter) 기능이 실행되면서, 그 위에 Julia 편집 패키지가 올라타게 된다.  시스템에서 로컬 웹서버가 만들어지고, 그것에 연결되도록 시스템의 기본 웹브라우저가 실행되면서 iJulia 편집 환경이 나타나게 된다.
-* 참고로, Jupyter라는 것은 기존의 iPython Notebook의 업그레이드 버전이라고 보면 된다.  기존에는 Python 전용이었는데 이제부터는 다른 다양한 언어들도 이곳에서 전부 실행 가능하게 되었다.  실행 가능한 언어들의 목록은 [이곳](https://github.com/ipython/ipython/wiki/IPython-kernels-for-other-languages)을 참고.  Jupyter로 여러가지 언어들의 커널을 설치해 보려면 [[이곳 | Jupyter]] 참조.
+* 참고로, [Jupyter](http://blog.nacyot.com/presentations/rorlab_jupyter/)라는 것은 기존의 iPython Notebook의 업그레이드 버전이라고 보면 된다.  기존에는 Python 전용이었는데 이제부터는 다른 다양한 언어들도 이곳에서 전부 실행 가능하게 되었다.  실행 가능한 언어들의 목록은 [이곳](https://github.com/ipython/ipython/wiki/IPython-kernels-for-other-languages)을 참고.  Jupyter로 여러가지 언어들의 커널을 설치해 보려면 [[이곳 | Jupyter]] 참조.
 * Jupyter의 웹환경을 사용하는 IJulia를 사용할 경우, 작성된 코드 및 문서는 *.ipynb 포멧으로 저장된다.  텍스트 편집기로 열어보면 xml 파일임을 알 수 있는데, 이것 y체만으로는 써먹을데가 없겠지만... [Github의 Gist](https://gist.github.com/) 및 [nbviewer](http://nbviewer.ipython.org/) 서비스를 이용하면 아주 편리하게 웹에 자신의 Notebook 내용을 그대로 얼려서 게시할 수 있다는 잇점이 있다.
 * 참고로 Gist라는 것은 소스코드를 복사해 넣고 웹에서 예쁘고 편리하게 사용할 수 있도록 주소를 제공해 주는 서비스이다.  Gist에 간단한 문장이나 코드를 복사해 넣고 URL주소를 받은 다음, 그 주소를 html 작성할 때 그 주소를 이용해서 삽입(embed)해 넣으면 예쁘게 하이라이트된 코드를 보여줄 수 있다.  *.ipynb 파일은 xml 코드 전체를 통째로 복사해 넣으면 된다.  Nbviewer 서비스는, 여기에 Gist 주소를 넣고 변환을 시킨 후 나오는 URL주소를 삽입(embed)해 넣으면 *.ipynb 파일이 원래의 모습 그대로 얼려져서 웹에 게시할 수 있게 된다.  좀 더 구체적인 사용방법은 [이곳](https://code.google.com/p/bio-k/wiki/BioInformaticsUsingPythonIPython )을 참고.
 
