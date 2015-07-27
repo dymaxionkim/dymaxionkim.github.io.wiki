@@ -92,7 +92,7 @@ cd /home/dong
 ipython notebook
 ```
 ```
-sudo chmod 700 /opt/Jupyter.sh
+sudo chmod 777 /opt/Jupyter.sh
 sudo ln -s /opt/Jupyter.sh /usr/bin/Jupyter
 ```
 
